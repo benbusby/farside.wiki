@@ -1,3 +1,5 @@
+See [#29](https://github.com/benbusby/farside/issues/29)
+
 ```javascript
 // ==UserScript== 
 // @name        Farside
