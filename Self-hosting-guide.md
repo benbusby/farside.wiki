@@ -1,0 +1,1 @@
+Ben, I will come back here and write a tutorial on self hosting.
