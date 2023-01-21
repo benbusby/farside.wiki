@@ -3,7 +3,16 @@ Farside has a list of public instances in this repo. But for some services, it p
 |Service|Where to edit|Instructions|
 |---|---|---|
 |Nitter|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
-|Whoogle|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
+|Piped|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Lingva|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Rimgo|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Wikiless|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Librarian|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Proxitok|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Proxitok|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Librex|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
+|Quetre|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
+|Libremdb|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Searx|Parent|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
 |Libreddit|Parent|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
 |Invidious|Parent|[Edit docs/instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md)|
