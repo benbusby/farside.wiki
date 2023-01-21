@@ -1,12 +1,12 @@
 Farside has a list of public instances in this repo. But for some services, it pulls in instances from the parent project. So if you want to add a service to Farside, here is a table that explains which files would need to be edited for which service:
 
-|Service|Where to edit|
-|---|---|
-|Nitter|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
-|Whoogle|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
-|Searx|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
-|Libreddit|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+|Service|Where to edit|Instructions|
+|---|---|---|
+|Nitter|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
+|Whoogle|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
+|Searx|Parent|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
+|Libreddit|Parent|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
+|   |   ||
+|   |   ||
+|   |   ||
+|   |   ||
