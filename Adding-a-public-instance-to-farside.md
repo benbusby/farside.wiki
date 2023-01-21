@@ -9,7 +9,6 @@ Farside has a list of public instances in this repo. But for some services, it p
 |Wikiless|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
 |Librarian|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
 |Proxitok|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
-|Proxitok|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
 |Librex|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Quetre|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Libremdb|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
