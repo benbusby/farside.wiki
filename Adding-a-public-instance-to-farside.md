@@ -6,7 +6,7 @@ Farside has a list of public instances in this repo. But for some services, it p
 |Whoogle|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Searx|Parent|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
 |Libreddit|Parent|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
-|   |   ||
+|Invidious|Parent|[Edit docs/instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md)|
 |   |   ||
 |   |   ||
 |   |   ||
