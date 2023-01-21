@@ -9,4 +9,5 @@ Farside has a list of public instances in this repo. But for some services, it p
 |Invidious|Parent|[Edit docs/instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md)|
 |Scribe|Parent|[Edit docs/instances.md](https://git.sr.ht/~edwardloveall/scribe/tree/main/docs/instances.md)|
 |teddit|Parent|[Edit instances.json](https://codeberg.org/teddit/teddit/src/branch/main/instances.json)|
+|Libreddit|Parent|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
 |   |   ||
