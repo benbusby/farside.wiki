@@ -7,6 +7,6 @@ Farside has a list of public instances in this repo. But for some services, it p
 |Searx|Parent|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
 |Libreddit|Parent|[See libreddit/libreddit-instances](https://github.com/libreddit/libreddit-instances)|
 |Invidious|Parent|[Edit docs/instances.md](https://github.com/iv-org/documentation/blob/master/docs/instances.md)|
-|   |   ||
+|Scribe|Parent|[Edit docs/instances.md](https://git.sr.ht/~edwardloveall/scribe/tree/main/docs/instances.md)|
 |   |   ||
 |   |   ||
