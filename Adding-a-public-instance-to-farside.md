@@ -9,7 +9,7 @@ Farside has a [list of public instances](https://github.com/benbusby/farside/blo
 |Wikiless|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
 |Librarian|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
 |Proxitok|Farside|[Edit services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json)|
-|Librex|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
+|Librex|Parent|[See "How to add your instance to the list"](https://github.com/hnhx/librex/wiki/How-to-add-your-instance-to-the-list)|
 |Quetre|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Libremdb|Parent|[Edit misc/instances.txt](https://github.com/benbusby/whoogle-search/blob/main/misc/instances.txt)|
 |Searx|Parent|[See searxng/searx-instances](https://github.com/searxng/searx-instances)|
