@@ -27,5 +27,5 @@ The deployed Farside site is updated every 24 hours. So it could take up to 24 h
 ### What's the difference between services-full.json and services.json?
 [services-full.json](https://github.com/benbusby/farside/blob/main/services-full.json) contains all of the instances. [services.json](https://github.com/benbusby/farside/blob/main/services.json) is the same list but with [services proxied by Cloudflare](https://github.com/benbusby/farside#regarding-cloudflare) removed.
 
-### My whoogle instance isn't showing up sometimes. Why?
+### My instance isn't showing up sometimes. Why?
 Your instance is probably being rate limited. Farside checks your instance every 5 minutes and removes you from the list if you are being rate-limited.
